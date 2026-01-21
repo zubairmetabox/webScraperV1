@@ -1,0 +1,12 @@
+{
+  "name": "nairaa-scraper",
+  "version": "1.0.0",
+  "description": "Scraper for nairaa.mu",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
